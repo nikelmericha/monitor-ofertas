@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monitor de Ofertas · Achadinhos da Casa</title>
+<meta name="claude:search" content="Página de apresentação de um aplicativo pessoal que consulta preços de produtos de casa, cozinha e organização pela API do Mercado Livre. Descreve o que o aplicativo faz e o que não faz. Visual simples, em texto, parecido com uma página de documentação ou ficha de projeto.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#fbfaf7; --fg:#1d2327; --muted:#5b666d; --line:#dcd8cf; --accent:#1f6f5c; --card:#f1efe8;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#14191b; --fg:#e8ecee; --muted:#9aa6ad; --line:#2c3539; --accent:#5fc3a8; --card:#1b2225;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14191b; --fg:#e8ecee; --muted:#9aa6ad; --line:#2c3539; --accent:#5fc3a8; --card:#1b2225;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:"Source Sans 3","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+  font-size:18px; line-height:1.6;
+}
+main{max-width:40rem; margin:0 auto; padding:3rem 1.25rem 4rem}
+h1{font-size:2rem; line-height:1.2; margin:0 0 .5rem; letter-spacing:-.01em}
+.sub{color:var(--muted); margin:0 0 2.5rem}
+h2{font-size:1.15rem; margin:2.25rem 0 .6rem}
+p{margin:0 0 1rem}
+ul{margin:0; padding-left:1.2rem}
+li{margin-bottom:.4rem}
+.box{background:var(--card); border-left:4px solid var(--accent); padding:1rem 1.25rem; border-radius:0 6px 6px 0}
+footer{margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>Monitor de Ofertas</h1>
+  <p class="sub">Aplicativo de uso pessoal do canal Achadinhos da Casa</p>
+
+  <p>O aplicativo consulta, por meio da API do Mercado Livre, o preço e o desconto de uma lista de produtos selecionados nas categorias casa, cozinha e organização. Com essas informações, o canal Achadinhos da Casa divulga promoções para seus seguidores.</p>
+
+  <h2>O que o aplicativo faz</h2>
+  <ul>
+    <li>Consulta o preço de produtos selecionados uma vez ao dia.</li>
+    <li>Registra o histórico de preços para identificar promoções reais.</li>
+    <li>Gera textos de divulgação das ofertas encontradas.</li>
+  </ul>
+
+  <h2>O que o aplicativo não faz</h2>
+  <div class="box">
+    <p style="margin:0">Não publica, edita ou altera anúncios. Não acessa dados de compradores. Não realiza compras nem vendas. Utiliza apenas permissão de leitura.</p>
+  </div>
+
+  <footer>Achadinhos da Casa · Aplicativo de uso pessoal</footer>
+</main>
+</body>
+</html>
